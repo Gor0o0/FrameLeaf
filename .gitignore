@@ -1,0 +1,6 @@
+/FrameLeaf.exe
+*.obj
+*.res
+*.o
+*.pdb
+__pycache__/
